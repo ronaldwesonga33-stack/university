@@ -1,5 +1,5 @@
 
-````{"variant":"standard","title":"README for University Landing Page","id":"58501"}
+
 # 🎓 Horizon University — Landing Page
 
 A **modern, responsive university landing page** built with **HTML, CSS, and JavaScript**.  
@@ -97,6 +97,5 @@ To redeploy after changes:
 ---
 
 > “Education is the most powerful weapon which you can use to change the world.” — *Nelson Mandela*
-````
 
-Would you like me to make it look even more polished with badges (e.g., GitHub Pages badge, HTML/CSS/JS shields, visitor counter)?
+
